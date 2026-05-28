@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IA - TechNoticias</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+
+        header p {
+            margin: 4px 0 0;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+
+        nav {
+            background-color: #0055a5;
+            padding: 10px 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        nav a.active {
+            font-weight: bold;
+            border-bottom: 2px solid white;
+            padding-bottom: 2px;
+        }
+
+        .contenido {
+            max-width: 900px;
+            margin: 20px auto;
+            display: flex;
+            gap: 20px;
+        }
+
+        .noticias {
+            flex: 2;
+        }
+
+        .noticias h2 {
+            font-size: 18px;
+            border-bottom: 2px solid #003366;
+            padding-bottom: 5px;
+        }
+
+        .noticia {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+
+        .noticia.destacada {
+            border-left: 4px solid #0055a5;
+        }
+
+        .noticia h3 {
+            
+            margin-bottom: 8px;
+            color: #003366;
+        }
+
+        .noticia p {
+            font-size: 23px;
+            color: #444;
+        }
+
+        .noticia span {
+            font-size: 12px;
+            color: #999;
+        }
+
+        .noticia img {
+            width: 100%;
+            max-height: 220px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .sidebar {
+            flex: 1;
+        }
+
+        .sidebar h2 {
+            font-size: 18px;
+            border-bottom: 2px solid #003366;
+            padding-bottom: 5px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .sidebar ul li {
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .sidebar .dato {
+            background-color: white;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            font-size: 13px;
+        }
+
+        .sidebar .dato strong {
+            display: block;
+            font-size: 20px;
+            color: #003366;
+            margin-bottom: 3px;
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>TechNoticias</h1>
+        <p>Plataforma de Noticias Tecnológicas</p>
+    </header>
+
+    <nav>
+        <a href="trabajo final.html">Inicio</a>
+        <a href="h.html">Tecnología</a>
+        <a href="ia.html" class="active">IA</a>
+        <a href="gaming.html">Gaming</a>
+        <a href="denuncias.html">denuncias</a>
+    </nav>
+
+    <div class="contenido">
+
+        <div class="noticias">
+            <h2>Noticias de Inteligencia Artificial</h2>
+
+            <div class="noticia destacada">
+                <img src="X5UVZHOYL5LUVESWZKWGQ43TCU.avif" alt="Ley de IA">
+                <h3>Prohibición de los deepfakes sexuales y multas millonarias: el Gobierno aprueba su ley de IA</h3>
+                <p>El Consejo de Ministros aprobó la normativa que traspone el reglamento europeo de inteligencia artificial. La ley establece qué aplicaciones están prohibidas, incluidos los deepfakes sexuales no consentidos, y fija multas de hasta 35 millones de euros para quienes incumplan las disposiciones más graves. También regula el uso de IA en contratación laboral, créditos y justicia penal.</p>
+               <h3 class="bro">23 de mayo de 2026</h3>
+            </div>
+
+            <div class="noticia">
+                <h3>La IA ya puede programar mejor que muchos desarrolladores profesionales</h3>
+                <p>Los nuevos modelos de inteligencia artificial generan debate sobre el futuro de la programación como carrera. Según un estudio de Stanford, los sistemas actuales resuelven el 78% de los problemas de código de nivel junior sin intervención humana. Los expertos señalan que los desarrolladores deberán enfocarse en arquitectura, lógica de negocio y supervisión de sistemas automatizados.</p>
+                <h3 class="bro">24 de mayo de 2026</h3>
+            </div>
+
+            <div class="noticia">
+                <h3>OpenAI lanza GPT-6 con capacidades de razonamiento científico autónomo</h3>
+                <p>La nueva versión del modelo insignia de OpenAI puede diseñar y ejecutar experimentos científicos de manera autónoma, revisar literatura académica y formular hipótesis originales. Ya ha sido adoptado por laboratorios farmacéuticos para acelerar el descubrimiento de moléculas candidatas a medicamentos contra el cáncer y el Alzheimer.</p>
+                <h3 class="bro">20 de mayo de 2026</h3>
+            </div>
+
+            <div class="noticia">
+                <h3>China supera a EE. UU. en número de patentes de IA por tercer año consecutivo</h3>
+                <p>Según la Organización Mundial de la Propiedad Intelectual, China registró 42.000 patentes relacionadas con IA en 2025, frente a las 31.000 de Estados Unidos. La brecha se amplía especialmente en visión artificial, procesamiento de lenguaje natural y aplicaciones industriales. La Unión Europea ocupó el tercer puesto con 18.000 patentes.</p>
+                <h3 class="bro">24 de mayo de 2026</h3>
+            </div>
+
+            <div class="noticia">
+                <h3>La IA generativa llega a los tribunales: primer juicio con evidencia generada por IA en España</h3>
+                <p>Un juzgado de Madrid admitió por primera vez una reconstrucción forense generada con inteligencia artificial como evidencia en un caso de fraude financiero. El hecho abre un debate jurídico sobre la validez probatoria de los contenidos sintéticos y la necesidad de regular su uso en procesos judiciales.</p>
+               <h3 class="bro">18 de mayo de 2026</h3>
+            </div>
+
+        </div>
+
+        <div class="sidebar">
+            <h2>IA en Cifras</h2>
+            <div class="dato">
+                <strong>$1.8 T</strong> Valor esperado del mercado IA en 2030
+            </div>
+            <div class="dato">
+                <strong>300 M</strong> Empleos impactados por la IA para 2030
+            </div>
+            <div class="dato">
+                <strong>73%</strong> De empresas Fortune 500 usan IA hoy
+            </div>
+
+            <h2 style="margin:20px;">Artículos Relacionados</h2>
+            <ul>
+                <li>¿Qué es el aprendizaje automático?</li>
+                <li>IA y ética: los grandes dilemas</li>
+                <li>Cómo funciona ChatGPT</li>
+                <li>IA en medicina y salud</li>
+                <li>El futuro del trabajo con IA</li>
+                <li>Regulación de IA en el mundo</li>
+            </ul>
+        </div>
+
+    </div>
+
+   
+</body>
+</html>
